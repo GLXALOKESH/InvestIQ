@@ -1,0 +1,3 @@
+{
+  "README": "This directory contains pre-fetched JSON fallback data for demo tickers. These files are used when live Yahoo Finance API calls fail (e.g., rate limiting, network issues during demo). The files are populated by running a successful live fetch first."
+}
